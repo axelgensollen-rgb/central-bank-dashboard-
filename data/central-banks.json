@@ -1,12 +1,12 @@
 {
   "source": "Hybrid primary-market sources",
-  "updated_at": "2026-12-09T21:23+01:00",
+  "updated_at": "2026-12-10T23:15+01:00",
   "calendar_updated_at": "2026-09-30",
   "history_note": "J-7 and J-30 curves are reconstructed from public historical market-pricing anchors and interpolated where exact meeting-by-meeting historical odds are not freely available. They are shown as derived historical trajectories, not exact exchange snapshots.",
   "banks": {
     "FED": {
       "rate": 3.875,
-      "next": "2026-12-09",
+      "next": "2027-01-27",
       "official_source": "Federal Reserve",
       "calendar_source": "Federal Reserve FOMC calendar",
       "market_source": "CME FedWatch",
@@ -140,15 +140,15 @@
       },
       "meetings": [
         {
-          "date": "2026-12-09",
-          "up": 98.0,
-          "hold": 2.0,
+          "date": "2027-01-27",
+          "up": 99.4,
+          "hold": 0.6,
           "down": 0.0,
           "source": "Central Bank Watch",
           "source_url": "https://centralbank.watch/",
           "probability_type": "next_meeting",
           "source_priority": 50,
-          "verified_at": "2026-12-09T21:23+01:00"
+          "verified_at": "2026-12-10T23:15+01:00"
         }
       ],
       "curve_snapshots": {
@@ -1823,9 +1823,47 @@
             "date": "2027-10-27",
             "rate": 4.83
           }
+        ],
+        "2026-12-10": [
+          {
+            "date": "2026-10-28",
+            "rate": 4.04
+          },
+          {
+            "date": "2026-12-09",
+            "rate": 4.25
+          },
+          {
+            "date": "2027-01-27",
+            "rate": 4.4
+          },
+          {
+            "date": "2027-03-17",
+            "rate": 4.57
+          },
+          {
+            "date": "2027-04-28",
+            "rate": 4.67
+          },
+          {
+            "date": "2027-06-09",
+            "rate": 4.77
+          },
+          {
+            "date": "2027-07-28",
+            "rate": 4.81
+          },
+          {
+            "date": "2027-09-15",
+            "rate": 4.85
+          },
+          {
+            "date": "2027-10-27",
+            "rate": 4.83
+          }
         ]
       },
-      "probability_checked_at": "2026-12-09T21:23+01:00"
+      "probability_checked_at": "2026-12-10T23:15+01:00"
     },
     "BCE": {
       "rate": 2.5,
@@ -1940,14 +1978,14 @@
       "meetings": [
         {
           "date": "2026-12-17",
-          "up": 90.6,
-          "hold": 9.4,
+          "up": 90.5,
+          "hold": 9.5,
           "down": 0.0,
           "source": "Central Bank Watch",
           "source_url": "https://centralbank.watch/",
           "probability_type": "next_meeting",
           "source_priority": 50,
-          "verified_at": "2026-12-09T21:23+01:00"
+          "verified_at": "2026-12-10T23:15+01:00"
         }
       ],
       "curve_snapshots": {
@@ -3270,9 +3308,39 @@
             "date": "2027-07-22",
             "rate": 3.45
           }
+        ],
+        "2026-12-10": [
+          {
+            "date": "2026-10-29",
+            "rate": 2.58
+          },
+          {
+            "date": "2026-12-17",
+            "rate": 2.8
+          },
+          {
+            "date": "2027-02-04",
+            "rate": 2.97
+          },
+          {
+            "date": "2027-03-18",
+            "rate": 3.26
+          },
+          {
+            "date": "2027-04-29",
+            "rate": 3.22
+          },
+          {
+            "date": "2027-06-10",
+            "rate": 3.31
+          },
+          {
+            "date": "2027-07-22",
+            "rate": 3.45
+          }
         ]
       },
-      "probability_checked_at": "2026-12-09T21:23+01:00"
+      "probability_checked_at": "2026-12-10T23:15+01:00"
     },
     "BoE": {
       "rate": 3.75,
@@ -3387,14 +3455,14 @@
       "meetings": [
         {
           "date": "2026-12-17",
-          "up": 83.0,
-          "hold": 17.0,
+          "up": 83.4,
+          "hold": 16.6,
           "down": 0.0,
           "source": "Central Bank Watch",
           "source_url": "https://centralbank.watch/",
           "probability_type": "next_meeting",
           "source_priority": 50,
-          "verified_at": "2026-12-09T21:23+01:00"
+          "verified_at": "2026-12-10T23:15+01:00"
         }
       ],
       "curve_snapshots": {
@@ -4717,9 +4785,39 @@
             "date": "2027-07-29",
             "rate": 4.84
           }
+        ],
+        "2026-12-10": [
+          {
+            "date": "2026-11-05",
+            "rate": 3.97
+          },
+          {
+            "date": "2026-12-17",
+            "rate": 4.15
+          },
+          {
+            "date": "2027-02-04",
+            "rate": 4.36
+          },
+          {
+            "date": "2027-03-18",
+            "rate": 4.53
+          },
+          {
+            "date": "2027-04-29",
+            "rate": 4.68
+          },
+          {
+            "date": "2027-06-17",
+            "rate": 4.78
+          },
+          {
+            "date": "2027-07-29",
+            "rate": 4.84
+          }
         ]
       },
-      "probability_checked_at": "2026-12-09T21:23+01:00"
+      "probability_checked_at": "2026-12-10T23:15+01:00"
     },
     "BoJ": {
       "rate": 1.25,
@@ -4834,14 +4932,14 @@
       "meetings": [
         {
           "date": "2026-12-17",
-          "up": 64.2,
-          "hold": 35.8,
+          "up": 62.4,
+          "hold": 37.6,
           "down": 0.0,
           "source": "Central Bank Watch",
           "source_url": "https://centralbank.watch/",
           "probability_type": "next_meeting",
           "source_priority": 50,
-          "verified_at": "2026-12-09T21:23+01:00"
+          "verified_at": "2026-12-10T23:15+01:00"
         }
       ],
       "curve_snapshots": {
@@ -6164,9 +6262,39 @@
             "date": "2027-07-22",
             "rate": 2.32
           }
+        ],
+        "2026-12-10": [
+          {
+            "date": "2026-10-30",
+            "rate": 1.74
+          },
+          {
+            "date": "2026-12-18",
+            "rate": 1.74
+          },
+          {
+            "date": "2027-01-22",
+            "rate": 1.79
+          },
+          {
+            "date": "2027-03-18",
+            "rate": 2.0
+          },
+          {
+            "date": "2027-04-28",
+            "rate": 2.0
+          },
+          {
+            "date": "2027-06-11",
+            "rate": 2.0
+          },
+          {
+            "date": "2027-07-22",
+            "rate": 2.32
+          }
         ]
       },
-      "probability_checked_at": "2026-12-09T21:23+01:00"
+      "probability_checked_at": "2026-12-10T23:15+01:00"
     },
     "BoC": {
       "rate": 2.25,
@@ -6200,42 +6328,42 @@
         },
         {
           "date": "2027-01-27",
-          "rate": 2.795,
+          "rate": 2.775,
           "market_source": "TMX 1M CORRA futures"
         },
         {
           "date": "2027-03-03",
-          "rate": 2.9,
+          "rate": 2.895,
           "market_source": "TMX 1M CORRA futures"
         },
         {
           "date": "2027-04-28",
-          "rate": 3.023,
+          "rate": 3.008,
           "market_source": "TMX 3M CORRA futures term structure"
         },
         {
           "date": "2027-06-02",
-          "rate": 3.064,
+          "rate": 3.046,
           "market_source": "TMX 3M CORRA futures term structure"
         },
         {
           "date": "2027-07-21",
-          "rate": 3.107,
+          "rate": 3.083,
           "market_source": "TMX 3M CORRA futures term structure"
         },
         {
           "date": "2027-09-08",
-          "rate": 3.145,
+          "rate": 3.115,
           "market_source": "TMX 3M CORRA futures term structure"
         },
         {
           "date": "2027-10-27",
-          "rate": 3.173,
+          "rate": 3.138,
           "market_source": "TMX 3M CORRA futures term structure"
         },
         {
           "date": "2027-12-08",
-          "rate": 3.196,
+          "rate": 3.157,
           "market_source": "TMX 3M CORRA futures term structure"
         }
       ],
@@ -6247,39 +6375,39 @@
           },
           {
             "date": "2026-12-09",
-            "rate": 2.695
+            "rate": 2.697
           },
           {
             "date": "2027-01-27",
-            "rate": 2.77
+            "rate": 2.775
           },
           {
             "date": "2027-03-03",
-            "rate": 3.0
+            "rate": 3.025
           },
           {
             "date": "2027-04-28",
-            "rate": 3.167
+            "rate": 3.209
           },
           {
             "date": "2027-06-02",
-            "rate": 3.224
+            "rate": 3.272
           },
           {
             "date": "2027-07-21",
-            "rate": 3.284
+            "rate": 3.34
           },
           {
             "date": "2027-09-08",
-            "rate": 3.337
+            "rate": 3.401
           },
           {
             "date": "2027-10-27",
-            "rate": 3.377
+            "rate": 3.442
           },
           {
             "date": "2027-12-08",
-            "rate": 3.41
+            "rate": 3.475
           }
         ],
         "month": [
@@ -6289,39 +6417,39 @@
           },
           {
             "date": "2026-12-09",
-            "rate": 2.585
+            "rate": 2.6
           },
           {
             "date": "2027-01-27",
-            "rate": 2.625
+            "rate": 2.65
           },
           {
             "date": "2027-03-03",
-            "rate": 2.833
+            "rate": 2.934
           },
           {
             "date": "2027-04-28",
-            "rate": 2.905
+            "rate": 3.03
           },
           {
             "date": "2027-06-02",
-            "rate": 2.945
+            "rate": 3.081
           },
           {
             "date": "2027-07-21",
-            "rate": 2.999
+            "rate": 3.141
           },
           {
             "date": "2027-09-08",
-            "rate": 3.052
+            "rate": 3.197
           },
           {
             "date": "2027-10-27",
-            "rate": 3.102
+            "rate": 3.242
           },
           {
             "date": "2027-12-08",
-            "rate": 3.143
+            "rate": 3.279
           }
         ]
       },
@@ -8173,6 +8301,48 @@
             "date": "2027-12-08",
             "rate": 3.196
           }
+        ],
+        "2026-12-10": [
+          {
+            "date": "2026-10-28",
+            "rate": 2.297
+          },
+          {
+            "date": "2026-12-09",
+            "rate": 2.7
+          },
+          {
+            "date": "2027-01-27",
+            "rate": 2.775
+          },
+          {
+            "date": "2027-03-03",
+            "rate": 2.895
+          },
+          {
+            "date": "2027-04-28",
+            "rate": 3.008
+          },
+          {
+            "date": "2027-06-02",
+            "rate": 3.046
+          },
+          {
+            "date": "2027-07-21",
+            "rate": 3.083
+          },
+          {
+            "date": "2027-09-08",
+            "rate": 3.115
+          },
+          {
+            "date": "2027-10-27",
+            "rate": 3.138
+          },
+          {
+            "date": "2027-12-08",
+            "rate": 3.157
+          }
         ]
       }
     },
@@ -8327,13 +8497,13 @@
         {
           "date": "2027-02-09",
           "up": 0.0,
-          "hold": 91.6,
-          "down": 8.4,
+          "hold": 94.4,
+          "down": 5.6,
           "source": "Central Bank Watch",
           "source_url": "https://centralbank.watch/",
           "probability_type": "next_meeting",
           "source_priority": 50,
-          "verified_at": "2026-12-09T21:23+01:00"
+          "verified_at": "2026-12-10T23:15+01:00"
         }
       ],
       "curve_snapshots": {
@@ -10184,9 +10354,51 @@
             "date": "2027-12-14",
             "rate": 5.005
           }
+        ],
+        "2026-12-10": [
+          {
+            "date": "2026-11-03",
+            "rate": 4.695
+          },
+          {
+            "date": "2026-12-08",
+            "rate": 4.745
+          },
+          {
+            "date": "2027-02-09",
+            "rate": 4.825
+          },
+          {
+            "date": "2027-03-23",
+            "rate": 4.88
+          },
+          {
+            "date": "2027-05-04",
+            "rate": 4.99
+          },
+          {
+            "date": "2027-06-22",
+            "rate": 5.005
+          },
+          {
+            "date": "2027-08-10",
+            "rate": 5.02
+          },
+          {
+            "date": "2027-09-28",
+            "rate": 5.02
+          },
+          {
+            "date": "2027-11-02",
+            "rate": 5.015
+          },
+          {
+            "date": "2027-12-14",
+            "rate": 5.005
+          }
         ]
       },
-      "probability_checked_at": "2026-12-09T21:23+01:00"
+      "probability_checked_at": "2026-12-10T23:15+01:00"
     },
     "BNS": {
       "rate": 0.0,
@@ -10279,7 +10491,7 @@
           "source_url": "https://centralbank.watch/",
           "probability_type": "next_meeting",
           "source_priority": 50,
-          "verified_at": "2026-12-09T21:23+01:00"
+          "verified_at": "2026-12-10T23:15+01:00"
         }
       ],
       "curve_snapshots": {
@@ -11250,13 +11462,35 @@
             "date": "2027-12-16",
             "rate": 0.85
           }
+        ],
+        "2026-12-10": [
+          {
+            "date": "2026-12-10",
+            "rate": 0.1
+          },
+          {
+            "date": "2027-03-18",
+            "rate": 0.32
+          },
+          {
+            "date": "2027-06-24",
+            "rate": 0.57
+          },
+          {
+            "date": "2027-09-23",
+            "rate": 0.75
+          },
+          {
+            "date": "2027-12-16",
+            "rate": 0.85
+          }
         ]
       },
-      "probability_checked_at": "2026-12-09T21:23+01:00"
+      "probability_checked_at": "2026-12-10T23:15+01:00"
     },
     "RBNZ": {
       "rate": 2.75,
-      "next": "2026-10-28",
+      "next": "2027-02-17",
       "official_source": "Reserve Bank of New Zealand",
       "calendar_source": "RBNZ OCR decision calendar",
       "market_source": "RBNZ / BNZ public OIS market-pricing anchors",
@@ -11424,6 +11658,17 @@
           "hold": 82.0,
           "down": 0.0,
           "source": "Derived from RBNZ-reported year-end market pricing"
+        },
+        {
+          "date": "2027-02-17",
+          "up": 92.4,
+          "hold": 7.6,
+          "down": 0.0,
+          "source": "Central Bank Watch",
+          "source_url": "https://centralbank.watch/",
+          "probability_type": "next_meeting",
+          "source_priority": 50,
+          "verified_at": "2026-12-10T23:15+01:00"
         }
       ],
       "curve_snapshots": {
@@ -13274,11 +13519,54 @@
             "date": "2027-12-08",
             "rate": 3.6
           }
+        ],
+        "2026-12-10": [
+          {
+            "date": "2026-10-28",
+            "rate": 2.955
+          },
+          {
+            "date": "2026-12-09",
+            "rate": 3.0
+          },
+          {
+            "date": "2027-02-10",
+            "rate": 3.104
+          },
+          {
+            "date": "2027-03-17",
+            "rate": 3.162
+          },
+          {
+            "date": "2027-05-05",
+            "rate": 3.242
+          },
+          {
+            "date": "2027-06-16",
+            "rate": 3.312
+          },
+          {
+            "date": "2027-08-04",
+            "rate": 3.392
+          },
+          {
+            "date": "2027-09-15",
+            "rate": 3.462
+          },
+          {
+            "date": "2027-10-27",
+            "rate": 3.531
+          },
+          {
+            "date": "2027-12-08",
+            "rate": 3.6
+          }
         ]
-      }
+      },
+      "probability_checked_at": "2026-12-10T23:15+01:00"
     }
   },
-  "last_checked_at": "2026-12-09T21:23+01:00",
+  "last_checked_at": "2026-12-10T23:15+01:00",
   "source_status": {
     "asx_rba": "checked",
     "tmx_boc": "checked",
@@ -13291,7 +13579,7 @@
     "cbw_BoJ": "parsed",
     "cbw_BoC": "unavailable_or_unparsed",
     "cbw_RBA": "parsed",
-    "cbw_RBNZ": "unavailable_or_unparsed",
+    "cbw_RBNZ": "parsed",
     "cbw_BNS": "parsed"
   },
   "probability_sources": {
@@ -13319,10 +13607,11 @@
   "refresh_status": "data_updated",
   "refresh_changes": [
     "BCE:probability",
-    "BNS:probability",
     "BoC:curve",
     "BoE:probability",
     "BoJ:probability",
-    "RBA:probability"
+    "FED:probability",
+    "RBA:probability",
+    "RBNZ:probability"
   ]
 }

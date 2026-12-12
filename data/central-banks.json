@@ -1,6 +1,6 @@
 {
   "source": "Hybrid primary-market sources",
-  "updated_at": "2026-12-12T00:08+01:00",
+  "updated_at": "2026-12-12T22:53+01:00",
   "calendar_updated_at": "2026-09-30",
   "history_note": "J-7 and J-30 curves are reconstructed from public historical market-pricing anchors and interpolated where exact meeting-by-meeting historical odds are not freely available. They are shown as derived historical trajectories, not exact exchange snapshots.",
   "banks": {
@@ -141,14 +141,14 @@
       "meetings": [
         {
           "date": "2027-01-27",
-          "up": 99.4,
-          "hold": 0.6,
+          "up": 79.6,
+          "hold": 20.5,
           "down": 0.0,
           "source": "Central Bank Watch",
           "source_url": "https://centralbank.watch/",
           "probability_type": "next_meeting",
           "source_priority": 50,
-          "verified_at": "2026-12-12T00:08+01:00"
+          "verified_at": "2026-12-12T22:53+01:00"
         }
       ],
       "curve_snapshots": {
@@ -1825,7 +1825,7 @@
           }
         ]
       },
-      "probability_checked_at": "2026-12-12T00:08+01:00"
+      "probability_checked_at": "2026-12-12T22:53+01:00"
     },
     "BCE": {
       "rate": 2.5,
@@ -1940,14 +1940,14 @@
       "meetings": [
         {
           "date": "2026-12-17",
-          "up": 91.1,
-          "hold": 8.9,
+          "up": 93.2,
+          "hold": 6.8,
           "down": 0.0,
           "source": "Central Bank Watch",
           "source_url": "https://centralbank.watch/",
           "probability_type": "next_meeting",
           "source_priority": 50,
-          "verified_at": "2026-12-12T00:08+01:00"
+          "verified_at": "2026-12-12T22:53+01:00"
         }
       ],
       "curve_snapshots": {
@@ -3272,7 +3272,7 @@
           }
         ]
       },
-      "probability_checked_at": "2026-12-12T00:08+01:00"
+      "probability_checked_at": "2026-12-12T22:53+01:00"
     },
     "BoE": {
       "rate": 3.75,
@@ -3387,14 +3387,14 @@
       "meetings": [
         {
           "date": "2026-12-17",
-          "up": 85.9,
-          "hold": 14.2,
+          "up": 75.4,
+          "hold": 24.7,
           "down": 0.0,
           "source": "Central Bank Watch",
           "source_url": "https://centralbank.watch/",
           "probability_type": "next_meeting",
           "source_priority": 50,
-          "verified_at": "2026-12-12T00:08+01:00"
+          "verified_at": "2026-12-12T22:53+01:00"
         }
       ],
       "curve_snapshots": {
@@ -4719,7 +4719,7 @@
           }
         ]
       },
-      "probability_checked_at": "2026-12-12T00:08+01:00"
+      "probability_checked_at": "2026-12-12T22:53+01:00"
     },
     "BoJ": {
       "rate": 1.25,
@@ -4834,14 +4834,14 @@
       "meetings": [
         {
           "date": "2026-12-17",
-          "up": 63.7,
-          "hold": 36.3,
+          "up": 62.1,
+          "hold": 37.9,
           "down": 0.0,
           "source": "Central Bank Watch",
           "source_url": "https://centralbank.watch/",
           "probability_type": "next_meeting",
           "source_priority": 50,
-          "verified_at": "2026-12-12T00:08+01:00"
+          "verified_at": "2026-12-12T22:53+01:00"
         }
       ],
       "curve_snapshots": {
@@ -6166,7 +6166,7 @@
           }
         ]
       },
-      "probability_checked_at": "2026-12-12T00:08+01:00"
+      "probability_checked_at": "2026-12-12T22:53+01:00"
     },
     "BoC": {
       "rate": 2.25,
@@ -8327,13 +8327,13 @@
         {
           "date": "2027-02-09",
           "up": 0.0,
-          "hold": 97.2,
-          "down": 2.8,
+          "hold": 94.4,
+          "down": 5.6,
           "source": "Central Bank Watch",
           "source_url": "https://centralbank.watch/",
           "probability_type": "next_meeting",
           "source_priority": 50,
-          "verified_at": "2026-12-12T00:08+01:00"
+          "verified_at": "2026-12-12T22:53+01:00"
         }
       ],
       "curve_snapshots": {
@@ -10186,7 +10186,7 @@
           }
         ]
       },
-      "probability_checked_at": "2026-12-12T00:08+01:00"
+      "probability_checked_at": "2026-12-12T22:53+01:00"
     },
     "BNS": {
       "rate": 0.0,
@@ -10272,14 +10272,14 @@
       "meetings": [
         {
           "date": "2027-03-18",
-          "up": 61.3,
-          "hold": 38.7,
+          "up": 49.2,
+          "hold": 50.8,
           "down": 0.0,
           "source": "Central Bank Watch",
           "source_url": "https://centralbank.watch/",
           "probability_type": "next_meeting",
           "source_priority": 50,
-          "verified_at": "2026-12-12T00:08+01:00"
+          "verified_at": "2026-12-12T22:53+01:00"
         }
       ],
       "curve_snapshots": {
@@ -11252,7 +11252,7 @@
           }
         ]
       },
-      "probability_checked_at": "2026-12-12T00:08+01:00"
+      "probability_checked_at": "2026-12-12T22:53+01:00"
     },
     "RBNZ": {
       "rate": 2.75,
@@ -13290,7 +13290,7 @@
       "probability_checked_at": "2026-12-12T00:08+01:00"
     }
   },
-  "last_checked_at": "2026-12-12T00:08+01:00",
+  "last_checked_at": "2026-12-12T22:53+01:00",
   "source_status": {
     "asx_rba": "checked",
     "tmx_boc": "checked",
@@ -13303,7 +13303,7 @@
     "cbw_BoJ": "parsed",
     "cbw_BoC": "unavailable_or_unparsed",
     "cbw_RBA": "parsed",
-    "cbw_RBNZ": "parsed",
+    "cbw_RBNZ": "unavailable_or_unparsed",
     "cbw_BNS": "parsed"
   },
   "probability_sources": {
@@ -13332,10 +13332,9 @@
   "refresh_changes": [
     "BCE:probability",
     "BNS:probability",
-    "BoC:curve",
     "BoE:probability",
     "BoJ:probability",
-    "RBA:probability",
-    "RBNZ:probability"
+    "FED:probability",
+    "RBA:probability"
   ]
 }

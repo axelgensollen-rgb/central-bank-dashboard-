@@ -148,7 +148,7 @@
           "source_url": "https://centralbank.watch/",
           "probability_type": "next_meeting",
           "source_priority": 50,
-          "verified_at": "2026-12-20T12:52+01:00"
+          "verified_at": "2026-12-20T21:30+01:00"
         }
       ],
       "curve_snapshots": {
@@ -1787,7 +1787,7 @@
           }
         ]
       },
-      "probability_checked_at": "2026-12-20T12:52+01:00"
+      "probability_checked_at": "2026-12-20T21:30+01:00"
     },
     "BCE": {
       "rate": 2.5,
@@ -1909,7 +1909,7 @@
           "source_url": "https://centralbank.watch/",
           "probability_type": "next_meeting",
           "source_priority": 50,
-          "verified_at": "2026-12-20T12:52+01:00"
+          "verified_at": "2026-12-20T21:30+01:00"
         }
       ],
       "curve_snapshots": {
@@ -3204,7 +3204,7 @@
           }
         ]
       },
-      "probability_checked_at": "2026-12-20T12:52+01:00"
+      "probability_checked_at": "2026-12-20T21:30+01:00"
     },
     "BoE": {
       "rate": 3.75,
@@ -3326,7 +3326,7 @@
           "source_url": "https://centralbank.watch/",
           "probability_type": "next_meeting",
           "source_priority": 50,
-          "verified_at": "2026-12-20T12:52+01:00"
+          "verified_at": "2026-12-20T21:30+01:00"
         }
       ],
       "curve_snapshots": {
@@ -4621,7 +4621,7 @@
           }
         ]
       },
-      "probability_checked_at": "2026-12-20T12:52+01:00"
+      "probability_checked_at": "2026-12-20T21:30+01:00"
     },
     "BoJ": {
       "rate": 1.25,
@@ -4743,7 +4743,7 @@
           "source_url": "https://centralbank.watch/",
           "probability_type": "next_meeting",
           "source_priority": 50,
-          "verified_at": "2026-12-20T12:52+01:00"
+          "verified_at": "2026-12-20T21:30+01:00"
         }
       ],
       "curve_snapshots": {
@@ -6038,7 +6038,7 @@
           }
         ]
       },
-      "probability_checked_at": "2026-12-20T12:52+01:00"
+      "probability_checked_at": "2026-12-20T21:30+01:00"
     },
     "BoC": {
       "rate": 2.25,
@@ -8163,7 +8163,7 @@
           "source_url": "https://centralbank.watch/",
           "probability_type": "next_meeting",
           "source_priority": 50,
-          "verified_at": "2026-12-20T12:52+01:00"
+          "verified_at": "2026-12-20T21:30+01:00"
         }
       ],
       "curve_snapshots": {
@@ -9974,7 +9974,7 @@
           }
         ]
       },
-      "probability_checked_at": "2026-12-20T12:52+01:00"
+      "probability_checked_at": "2026-12-20T21:30+01:00"
     },
     "BNS": {
       "rate": 0.0,
@@ -10067,7 +10067,7 @@
           "source_url": "https://centralbank.watch/",
           "probability_type": "next_meeting",
           "source_priority": 50,
-          "verified_at": "2026-12-20T12:52+01:00"
+          "verified_at": "2026-12-20T21:30+01:00"
         }
       ],
       "curve_snapshots": {
@@ -11018,7 +11018,7 @@
           }
         ]
       },
-      "probability_checked_at": "2026-12-20T12:52+01:00"
+      "probability_checked_at": "2026-12-20T21:30+01:00"
     },
     "RBNZ": {
       "rate": 2.75,
@@ -11200,7 +11200,7 @@
           "source_url": "https://centralbank.watch/",
           "probability_type": "next_meeting",
           "source_priority": 50,
-          "verified_at": "2026-12-20T12:52+01:00"
+          "verified_at": "2026-12-20T21:30+01:00"
         }
       ],
       "curve_snapshots": {
@@ -13011,10 +13011,10 @@
           }
         ]
       },
-      "probability_checked_at": "2026-12-20T12:52+01:00"
+      "probability_checked_at": "2026-12-20T21:30+01:00"
     }
   },
-  "last_checked_at": "2026-12-20T12:52+01:00",
+  "last_checked_at": "2026-12-20T21:30+01:00",
   "source_status": {
     "asx_rba": "checked",
     "tmx_boc": "checked",

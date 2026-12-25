@@ -148,7 +148,7 @@
           "source_url": "https://centralbank.watch/",
           "probability_type": "next_meeting",
           "source_priority": 50,
-          "verified_at": "2026-12-25T14:26+01:00"
+          "verified_at": "2026-12-25T22:53+01:00"
         }
       ],
       "curve_snapshots": {
@@ -1787,7 +1787,7 @@
           }
         ]
       },
-      "probability_checked_at": "2026-12-25T14:26+01:00"
+      "probability_checked_at": "2026-12-25T22:53+01:00"
     },
     "BCE": {
       "rate": 2.5,
@@ -1909,7 +1909,7 @@
           "source_url": "https://centralbank.watch/",
           "probability_type": "next_meeting",
           "source_priority": 50,
-          "verified_at": "2026-12-25T14:26+01:00"
+          "verified_at": "2026-12-25T22:53+01:00"
         }
       ],
       "curve_snapshots": {
@@ -3204,7 +3204,7 @@
           }
         ]
       },
-      "probability_checked_at": "2026-12-25T14:26+01:00"
+      "probability_checked_at": "2026-12-25T22:53+01:00"
     },
     "BoE": {
       "rate": 3.75,
@@ -3326,7 +3326,7 @@
           "source_url": "https://centralbank.watch/",
           "probability_type": "next_meeting",
           "source_priority": 50,
-          "verified_at": "2026-12-25T14:26+01:00"
+          "verified_at": "2026-12-25T22:53+01:00"
         }
       ],
       "curve_snapshots": {
@@ -4621,7 +4621,7 @@
           }
         ]
       },
-      "probability_checked_at": "2026-12-25T14:26+01:00"
+      "probability_checked_at": "2026-12-25T22:53+01:00"
     },
     "BoJ": {
       "rate": 1.25,
@@ -4743,7 +4743,7 @@
           "source_url": "https://centralbank.watch/",
           "probability_type": "next_meeting",
           "source_priority": 50,
-          "verified_at": "2026-12-25T14:26+01:00"
+          "verified_at": "2026-12-25T22:53+01:00"
         }
       ],
       "curve_snapshots": {
@@ -6038,7 +6038,7 @@
           }
         ]
       },
-      "probability_checked_at": "2026-12-25T14:26+01:00"
+      "probability_checked_at": "2026-12-25T22:53+01:00"
     },
     "BoC": {
       "rate": 2.25,
@@ -8163,7 +8163,7 @@
           "source_url": "https://centralbank.watch/",
           "probability_type": "next_meeting",
           "source_priority": 50,
-          "verified_at": "2026-12-25T14:26+01:00"
+          "verified_at": "2026-12-25T22:53+01:00"
         }
       ],
       "curve_snapshots": {
@@ -9974,7 +9974,7 @@
           }
         ]
       },
-      "probability_checked_at": "2026-12-25T14:26+01:00"
+      "probability_checked_at": "2026-12-25T22:53+01:00"
     },
     "BNS": {
       "rate": 0.0,
@@ -10067,7 +10067,7 @@
           "source_url": "https://centralbank.watch/",
           "probability_type": "next_meeting",
           "source_priority": 50,
-          "verified_at": "2026-12-25T14:26+01:00"
+          "verified_at": "2026-12-25T22:53+01:00"
         }
       ],
       "curve_snapshots": {
@@ -11018,7 +11018,7 @@
           }
         ]
       },
-      "probability_checked_at": "2026-12-25T14:26+01:00"
+      "probability_checked_at": "2026-12-25T22:53+01:00"
     },
     "RBNZ": {
       "rate": 2.75,
@@ -11200,7 +11200,7 @@
           "source_url": "https://centralbank.watch/",
           "probability_type": "next_meeting",
           "source_priority": 50,
-          "verified_at": "2026-12-25T14:26+01:00"
+          "verified_at": "2026-12-25T22:53+01:00"
         }
       ],
       "curve_snapshots": {
@@ -13011,15 +13011,15 @@
           }
         ]
       },
-      "probability_checked_at": "2026-12-25T14:26+01:00"
+      "probability_checked_at": "2026-12-25T22:53+01:00"
     }
   },
-  "last_checked_at": "2026-12-25T14:26+01:00",
+  "last_checked_at": "2026-12-25T22:53+01:00",
   "source_status": {
     "asx_rba": "checked",
     "tmx_boc": "checked_no_curve_parse",
     "rbnz_official": "unavailable:HTTPError",
-    "bnz_rbnz_market": "unavailable:HTTPError",
+    "bnz_rbnz_market": "unavailable:TimeoutError",
     "central_bank_watch": "checked",
     "cbw_FED": "parsed",
     "cbw_BCE": "parsed",
@@ -13052,11 +13052,6 @@
       "url": "https://www.bnz.co.nz/institutional-banking/research/publications/outlook-for-borrowers"
     }
   },
-  "refresh_status": "data_updated",
-  "refresh_changes": [
-    "BCE:probability",
-    "BNS:probability",
-    "BoE:probability",
-    "BoJ:probability"
-  ]
+  "refresh_status": "checked_no_change",
+  "refresh_changes": []
 }
